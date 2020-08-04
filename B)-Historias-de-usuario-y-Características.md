@@ -1,1 +1,20 @@
-//
+# Historias de Usuario 
+
+1. Yo como usuario deseo guardar mis documentos en una base de datos para que puedan se accesados por otras personas.
+>  a) Crear una base de datos
+> > * Hacer que la base de datos guarde los repositorios creados.
+> > * Permitir que la base datos guarde la información de un documento.
+>  b) Crear un servidor API que permita la conexión con la base de datos
+> > * Crear conexión entre el rest API y la base de datos
+> > * Crear una conexión entre la interfaz y el rest API
+> > * Realizar método que encripte cada commit.
+2. Yo como usuario quiero guardar las versiones de cada archivo para mantener un registro de sus cambios.
+> >
+3. Yo como usuario quiero interactuar con una interfaz, para un mejor manejo de los comandos.
+4. Yo como usuario quiero que varios usuarios trabajen en mi repositorio, para trabajar en conjunto.
+5. Yo como usuario quiero movilizarme entre las diferentes versiones del repositorio para regresar a un commit específico.
+
+# Features
+* Acceso a una base de datos
+* Sincronización de archivos 
+* Interfaz práctica
