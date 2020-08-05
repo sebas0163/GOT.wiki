@@ -9,10 +9,18 @@
 > > * Crear una conexión entre la interfaz y el rest API
 > > * Realizar método que encripte cada commit.
 2. Yo como usuario quiero guardar las versiones de cada archivo para mantener un registro de sus cambios.
-> >
+> a) Permitir que la base de datos guarde un registro de las versiones de cada documento.
+> > * Guardar cada versión identificada por un número de commit
+> > * Guardar las lineas modificadas en dicha versión.
+> > * Método del api que convierta todo en json y lo envíe a la base de datos.
 3. Yo como usuario quiero interactuar con una interfaz, para un mejor manejo de los comandos.
+> a) Crear una GUI para la inserción de comandos
+> > * Crear un panel que permita la inserción de los comandos.
+> > * Crear una opción que permita seleccionar la carpeta sobre la cual se va a trabajar.
+> > * Mostrar el status de los archivos.
 4. Yo como usuario quiero que varios usuarios trabajen en mi repositorio, para trabajar en conjunto.
 5. Yo como usuario quiero movilizarme entre las diferentes versiones del repositorio para regresar a un commit específico.
+6. Yo como usuario quiero modificar los archivos locales
 
 # Features
 * Acceso a una base de datos
