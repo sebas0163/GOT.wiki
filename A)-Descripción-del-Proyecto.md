@@ -1,7 +1,7 @@
 # GOT
 Este programa es un manejador de versiones de archivos de texto que permite la colaboración entre varios usuarios. GOT se maneja mediante una aplicación de consola que permite gestionar los archivos mediante diferentes comandos.
 
-Su sintaxis es la siguiente got <comando>
+Su sintaxis es la siguiente got < comando >
 
 ## Comandos 
 
