@@ -14,7 +14,7 @@
 > a) Permitir que la base de datos guarde un registro de las versiones de cada documento.
 > > * Guardar cada versión identificada por un número de commit
 > > * Guardar las lineas modificadas en dicha versión.
-> > * Método del api que convierta todo en json y lo envíe a la base de datos.
+> > * Método del api que convierta la llamada en un Query SQL y lo envíe a la base de datos.
 
 3. Yo como usuario quiero interactuar con una interfaz, para un mejor manejo de los comandos.
 > a) Crear una GUI para la inserción de comandos
