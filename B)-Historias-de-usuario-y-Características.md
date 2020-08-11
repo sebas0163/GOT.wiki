@@ -15,8 +15,9 @@
 2. Yo como usuario quiero guardar las versiones de cada archivo para mantener un registro de sus cambios.
 > a) Permitir que la base de datos guarde un registro de las versiones de cada documento.
 > > * Guardar cada versión identificada por un número de commit
-> > * Guardar las lineas modificadas en dicha versión.
-> > * Método del api que convierta la llamada en un Query SQL y lo envíe a la base de datos.
+> > * Encriptar el nombre del commit mediante MD5
+> > * Guardar las lineas modificadas en dicha versión
+> > * Método del api que convierta la llamada en un Query SQL y lo envíe a la base de datos
 
 3. Yo como usuario quiero interactuar con una interfaz, para un mejor manejo de los comandos.
 > a) Crear una GUI para la inserción de comandos
@@ -43,6 +44,7 @@
 > > * Algoritmo de Huffman
 > > * Identificar las lineas que cambiaron en un documento.
 > > * Identificar si el usuario se encuentra al dia con los commits.
+> > * Permitir al usuario hacer merge de los archivos.
 
 # Features
 * Acceso a una base de datos
