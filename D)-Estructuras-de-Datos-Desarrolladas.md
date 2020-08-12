@@ -15,4 +15,4 @@ La base de datos está hecha para almacenar todos los datos necesarios para el c
 ## Funciones
 
 
-## Diagrama de algo
+## Diseño de la base de datos 
