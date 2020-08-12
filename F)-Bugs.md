@@ -1,1 +1,1 @@
-**Cambiar el nombre de un archivo:** Ya que la base de datos reconoce los archivos de un repositorio por su nombre, si el nombre del archivo es modificado la base de datos lo identificara como un nuevo archivo que se ha agregado al repositorio. 
+**Cambiar el nombre de un archivo:** Ya que la base de datos reconoce los archivos de un repositorio por su nombre, si el nombre del archivo es modificado la base de datos lo identificara como un nuevo archivo que se ha agregado al repositorio y no como una nueva version de un archivo antiguo. 
