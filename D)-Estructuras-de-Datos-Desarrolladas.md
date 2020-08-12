@@ -12,5 +12,7 @@ La base de datos está hecha para almacenar todos los datos necesarios para el c
 * **Usuario:** cada usuario está identificado con primary key, al igual, se especifica el nombre del usuario y en cual repositorio está trabajando.
 * **Versiones:** cada versión en esta tabla contiene está identificado por el número de commit, en el se especifica el mensaje del commit en el que se encuentra dicha versión, el documento al que pertenece la versión, el usuario que realizó el cambio, la fecha del cambio, el código de las lineas modificadas y el diccionario de dichas lineas.
 
+## Funciones
+
 
 ## Diagrama de algo
