@@ -4,7 +4,7 @@ La base de datos está hecha para almacenar todos los datos necesarios para el c
 * **Los repositorios:** contienen una colección de documentos que son subidos por el usuario.
 * **Los documentos:** estos son los documentos subidos por el usuario los cuales van a ser versionados.
 * **Los usuarios:** se guarda toda la información de los usuarios y sobre que repositorios están trabajando
-* ** Versiones:** se guardaran todos los cambios de los archivos por commit.
+* **Versiones:** se guardaran todos los cambios de los archivos por commit.
 
 ## Tablas 
 * **Documento:** está compuesta por un id que es la llave primaria de cada documento, por cada documento se especifica el nombre, a que repositorio pertenece, sus contenido original, su diccionario original y el último commit en el que fue modificado.
