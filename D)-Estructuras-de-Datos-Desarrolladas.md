@@ -26,3 +26,6 @@ En un scrip sql se crean procedimientos para las tablas, son parecidos a una fun
 
 
 ## Diseño de la base de datos 
+
+
+![](https://github.com/sebas0163/GOT/blob/master/Diagramas/GOT%20Database.png?raw=true)
